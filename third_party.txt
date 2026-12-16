@@ -1,0 +1,6 @@
+Cryengine Converter is developed by Markemp and contributors.
+Version expected: v2.0.2, portable Windows build.
+Upstream: https://github.com/Markemp/Cryengine-Converter
+Release: https://github.com/Markemp/Cryengine-Converter/releases/tag/v2.0.2
+License information: https://github.com/Markemp/Cryengine-Converter/blob/v2.0.2/LICENSE
+The portable converter and Blender are separately downloaded dependencies and are not included in the Workshop ZIP.

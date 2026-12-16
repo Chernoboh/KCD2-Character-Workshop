@@ -1,0 +1,20 @@
+KCD2 Character Workshop 0.4.4 | Portable Windows x64 build
+
+1. Extract the entire ZIP to a writable folder outside the game directory.
+2. Run KCD2 Character Workshop.exe. Keep workshop-worker.exe and _internal next to it.
+3. The first-run check looks for your KCD2 and Blender 4.5 LTS installations.
+   If a path is missing, browse to it in the main window and run Check setup.
+4. If needed, the Workshop downloads the official portable Cryengine Converter
+   v2.0.2 (about 86 MiB), verifies its SHA-256, and saves it in its own tools folder.
+   Network access is only needed for that download. No separate Python or Pillow
+   installation is necessary. To set up offline, select an already downloaded
+   copy of the exact official portable cgf-converter.exe in the setup window.
+
+Blender 4.5 LTS is needed for export. You can edit the resulting .blend files in
+Blender 5.x. KCD2 1.5.6 was tested. No game files or Steam settings are changed.
+This download does not contain game assets, Blender, or the Cryengine Converter.
+The Workshop executable is not digitally signed; the archive's published SHA-256
+can be used to verify that the downloaded ZIP matches the release.
+
+Cryengine Converter: https://github.com/Markemp/Cryengine-Converter/releases/tag/v2.0.2
+Blender 4.5 LTS: https://www.blender.org/download/lts/4-5/
